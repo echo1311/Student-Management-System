@@ -1,0 +1,166 @@
+{"level":"info","message":"Retrieved 0 courses successfully","timestamp":"2025-09-06T19:36:28.437Z"}
+{"level":"info","message":{"duration":"39ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":200},"timestamp":"2025-09-06T19:36:28.457Z"}
+{"level":"info","message":"Retrieved 0 courses successfully","timestamp":"2025-09-06T19:36:28.466Z"}
+{"level":"info","message":{"duration":"7ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":304},"timestamp":"2025-09-06T19:36:28.469Z"}
+{"courseId":"68bc8d5a47243d599b2ea390","level":"info","message":"New course created:","name":"maths","timestamp":"2025-09-06T19:36:58.908Z"}
+{"level":"info","message":{"body":{"description":"linear integration","duration":6,"name":"maths","status":"active"},"duration":"38ms","method":"POST","params":{},"path":"/api/courses","query":{},"status":201},"timestamp":"2025-09-06T19:36:58.912Z"}
+{"level":"info","message":"Retrieved 1 courses successfully","timestamp":"2025-09-06T19:36:58.924Z"}
+{"level":"info","message":{"duration":"12ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":200},"timestamp":"2025-09-06T19:36:58.928Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2025-09-06T19:36:58.978Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"49ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":200},"timestamp":"2025-09-06T19:36:58.981Z"}
+{"level":"info","message":"Retrieved 0 students successfully","timestamp":"2025-09-06T19:37:04.288Z"}
+{"level":"info","message":{"duration":"11ms","method":"GET","params":{},"path":"/api/students","query":{},"status":200},"timestamp":"2025-09-06T19:37:04.290Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2025-09-06T19:37:04.337Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"61ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2025-09-06T19:37:04.346Z"}
+{"level":"info","message":"Retrieved 0 students successfully","timestamp":"2025-09-06T19:37:05.464Z"}
+{"level":"info","message":{"duration":"8ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2025-09-06T19:37:05.468Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2025-09-06T19:37:05.485Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"29ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2025-09-06T19:37:05.489Z"}
+{"level":"info","message":"Retrieved 1 courses successfully","timestamp":"2025-09-06T19:37:07.112Z"}
+{"level":"info","message":{"duration":"6ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":304},"timestamp":"2025-09-06T19:37:07.114Z"}
+{"level":"info","message":"Retrieved 1 courses successfully","timestamp":"2025-09-06T19:37:10.204Z"}
+{"level":"info","message":{"duration":"5ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":304},"timestamp":"2025-09-06T19:37:10.206Z"}
+{"level":"info","message":"Retrieved 0 students successfully","timestamp":"2025-09-06T19:37:11.030Z"}
+{"level":"info","message":{"duration":"16ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2025-09-06T19:37:11.038Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2025-09-06T19:37:11.072Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"49ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2025-09-06T19:37:11.076Z"}
+{"level":"info","message":"Retrieved 0 students successfully","timestamp":"2025-09-06T19:37:11.849Z"}
+{"level":"info","message":{"duration":"8ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2025-09-06T19:37:11.851Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2025-09-06T19:37:11.866Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"20ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2025-09-06T19:37:11.867Z"}
+{"level":"info","message":"Retrieved 1 courses successfully","timestamp":"2025-09-06T19:37:41.151Z"}
+{"level":"info","message":{"duration":"3ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":304},"timestamp":"2025-09-06T19:37:41.152Z"}
+{"level":"info","message":"Retrieved 0 students successfully","timestamp":"2025-09-06T19:37:41.170Z"}
+{"level":"info","message":{"duration":"2ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2025-09-06T19:37:41.171Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2025-09-06T19:37:41.186Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"15ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2025-09-06T19:37:41.188Z"}
+{"level":"info","message":"Retrieved 1 courses successfully","timestamp":"2025-09-06T19:37:46.914Z"}
+{"level":"info","message":{"duration":"5ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":304},"timestamp":"2025-09-06T19:37:46.916Z"}
+{"level":"info","message":"Retrieved 0 students successfully","timestamp":"2025-09-06T19:37:46.934Z"}
+{"level":"info","message":{"duration":"3ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2025-09-06T19:37:46.935Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2025-09-06T19:37:46.964Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"23ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2025-09-06T19:37:46.965Z"}
+{"level":"info","message":"Retrieved 1 courses successfully","timestamp":"2025-09-06T19:38:42.433Z"}
+{"level":"info","message":{"duration":"5ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":304},"timestamp":"2025-09-06T19:38:42.435Z"}
+{"level":"info","message":"Retrieved 0 students successfully","timestamp":"2025-09-06T19:38:42.441Z"}
+{"level":"info","message":{"duration":"5ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2025-09-06T19:38:42.444Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2025-09-06T19:38:42.459Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"15ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2025-09-06T19:38:42.460Z"}
+{"level":"info","message":"Retrieved 1 courses successfully","timestamp":"2025-09-06T19:38:44.762Z"}
+{"level":"info","message":{"duration":"8ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":304},"timestamp":"2025-09-06T19:38:44.767Z"}
+{"level":"info","message":"Retrieved 0 students successfully","timestamp":"2025-09-06T19:38:44.781Z"}
+{"level":"info","message":{"duration":"4ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2025-09-06T19:38:44.782Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2025-09-06T19:38:44.797Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"19ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2025-09-06T19:38:44.798Z"}
+{"level":"info","message":"Retrieved 1 courses successfully","timestamp":"2025-09-06T19:38:45.557Z"}
+{"level":"info","message":{"duration":"5ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":304},"timestamp":"2025-09-06T19:38:45.559Z"}
+{"level":"info","message":"Retrieved 0 students successfully","timestamp":"2025-09-06T19:38:45.565Z"}
+{"level":"info","message":{"duration":"4ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2025-09-06T19:38:45.567Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2025-09-06T19:38:45.581Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"20ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2025-09-06T19:38:45.584Z"}
+{"level":"info","message":"Retrieved 1 courses successfully","timestamp":"2025-09-06T19:38:45.664Z"}
+{"level":"info","message":{"duration":"32ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":304},"timestamp":"2025-09-06T19:38:45.691Z"}
+{"level":"info","message":"Retrieved 0 students successfully","timestamp":"2025-09-06T19:38:45.697Z"}
+{"level":"info","message":{"duration":"11ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2025-09-06T19:38:45.705Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2025-09-06T19:38:45.718Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"29ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2025-09-06T19:38:45.725Z"}
+{"level":"info","message":"Retrieved 1 courses successfully","timestamp":"2025-09-06T19:38:45.914Z"}
+{"level":"info","message":{"duration":"5ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":304},"timestamp":"2025-09-06T19:38:45.917Z"}
+{"level":"info","message":"Retrieved 0 students successfully","timestamp":"2025-09-06T19:38:45.926Z"}
+{"level":"info","message":{"duration":"5ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2025-09-06T19:38:45.928Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2025-09-06T19:38:45.943Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"20ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2025-09-06T19:38:45.945Z"}
+{"level":"info","message":"Retrieved 1 courses successfully","timestamp":"2025-09-06T19:40:03.095Z"}
+{"level":"info","message":{"duration":"3ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":304},"timestamp":"2025-09-06T19:40:03.096Z"}
+{"level":"info","message":"Retrieved 0 students successfully","timestamp":"2025-09-06T19:40:03.105Z"}
+{"level":"info","message":{"duration":"3ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2025-09-06T19:40:03.106Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2025-09-06T19:40:03.137Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"35ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2025-09-06T19:40:03.139Z"}
+{"level":"info","message":"Retrieved 1 courses successfully","timestamp":"2025-09-06T19:40:04.590Z"}
+{"level":"info","message":{"duration":"5ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":304},"timestamp":"2025-09-06T19:40:04.591Z"}
+{"level":"info","message":"Retrieved 0 students successfully","timestamp":"2025-09-06T19:40:04.596Z"}
+{"level":"info","message":{"duration":"5ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2025-09-06T19:40:04.599Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2025-09-06T19:40:04.617Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"26ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2025-09-06T19:40:04.621Z"}
+{"level":"info","message":"Retrieved 1 courses successfully","timestamp":"2025-09-06T19:40:19.762Z"}
+{"level":"info","message":{"duration":"2ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":304},"timestamp":"2025-09-06T19:40:19.763Z"}
+{"level":"info","message":"Retrieved 0 students successfully","timestamp":"2025-09-06T19:40:19.776Z"}
+{"level":"info","message":{"duration":"3ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2025-09-06T19:40:19.777Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2025-09-06T19:40:19.790Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"16ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2025-09-06T19:40:19.791Z"}
+{"level":"info","message":"Retrieved 1 courses successfully","timestamp":"2025-09-06T19:40:23.271Z"}
+{"level":"info","message":{"duration":"6ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":304},"timestamp":"2025-09-06T19:40:23.274Z"}
+{"level":"info","message":"Retrieved 0 students successfully","timestamp":"2025-09-06T19:40:23.280Z"}
+{"level":"info","message":{"duration":"4ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2025-09-06T19:40:23.282Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2025-09-06T19:40:23.298Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"22ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2025-09-06T19:40:23.301Z"}
+{"level":"info","message":"Retrieved 1 courses successfully","timestamp":"2025-09-06T19:40:34.047Z"}
+{"level":"info","message":{"duration":"2ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":304},"timestamp":"2025-09-06T19:40:34.048Z"}
+{"level":"info","message":"Retrieved 0 students successfully","timestamp":"2025-09-06T19:40:34.068Z"}
+{"level":"info","message":{"duration":"4ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2025-09-06T19:40:34.070Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2025-09-06T19:40:34.082Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"11ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2025-09-06T19:40:34.083Z"}
+{"level":"info","message":"Retrieved 1 courses successfully","timestamp":"2025-09-06T19:40:36.565Z"}
+{"level":"info","message":{"duration":"6ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":304},"timestamp":"2025-09-06T19:40:36.566Z"}
+{"level":"info","message":"Retrieved 0 students successfully","timestamp":"2025-09-06T19:40:36.576Z"}
+{"level":"info","message":{"duration":"4ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2025-09-06T19:40:36.578Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2025-09-06T19:40:36.593Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"19ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2025-09-06T19:40:36.594Z"}
+{"level":"info","message":"Retrieved 1 courses successfully","timestamp":"2025-09-06T19:40:46.710Z"}
+{"level":"info","message":{"duration":"3ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":304},"timestamp":"2025-09-06T19:40:46.711Z"}
+{"level":"info","message":"Retrieved 0 students successfully","timestamp":"2025-09-06T19:40:46.726Z"}
+{"level":"info","message":{"duration":"3ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2025-09-06T19:40:46.728Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2025-09-06T19:40:46.737Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"14ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2025-09-06T19:40:46.740Z"}
+{"level":"info","message":"Retrieved 1 courses successfully","timestamp":"2025-09-06T19:41:10.304Z"}
+{"level":"info","message":{"duration":"5ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":304},"timestamp":"2025-09-06T19:41:10.307Z"}
+{"level":"info","message":"Retrieved 0 students successfully","timestamp":"2025-09-06T19:41:10.328Z"}
+{"level":"info","message":{"duration":"6ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2025-09-06T19:41:10.330Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2025-09-06T19:41:10.344Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"19ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2025-09-06T19:41:10.345Z"}
+{"level":"info","message":"Retrieved 1 courses successfully","timestamp":"2025-09-06T19:41:51.813Z"}
+{"level":"info","message":{"duration":"4ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":304},"timestamp":"2025-09-06T19:41:51.816Z"}
+{"level":"info","message":"Retrieved 0 students successfully","timestamp":"2025-09-06T19:41:51.829Z"}
+{"level":"info","message":{"duration":"7ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2025-09-06T19:41:51.833Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2025-09-06T19:41:51.841Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"14ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2025-09-06T19:41:51.842Z"}
+{"level":"info","message":"Retrieved 1 courses successfully","timestamp":"2025-09-06T19:41:54.462Z"}
+{"level":"info","message":{"duration":"3ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":304},"timestamp":"2025-09-06T19:41:54.463Z"}
+{"level":"info","message":"Retrieved 0 students successfully","timestamp":"2025-09-06T19:41:54.481Z"}
+{"level":"info","message":{"duration":"5ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2025-09-06T19:41:54.484Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2025-09-06T19:41:54.498Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"12ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2025-09-06T19:41:54.499Z"}
+{"level":"info","message":"Retrieved 1 courses successfully","timestamp":"2025-09-06T19:42:00.599Z"}
+{"level":"info","message":{"duration":"2ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":304},"timestamp":"2025-09-06T19:42:00.600Z"}
+{"level":"info","message":"Retrieved 0 students successfully","timestamp":"2025-09-06T19:42:00.626Z"}
+{"level":"info","message":{"duration":"3ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2025-09-06T19:42:00.627Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2025-09-06T19:42:00.637Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"13ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2025-09-06T19:42:00.641Z"}
+{"level":"info","message":"Retrieved 1 courses successfully","timestamp":"2025-09-06T19:43:57.605Z"}
+{"level":"info","message":{"duration":"3ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":304},"timestamp":"2025-09-06T19:43:57.606Z"}
+{"level":"info","message":"Retrieved 0 students successfully","timestamp":"2025-09-06T19:43:57.620Z"}
+{"level":"info","message":{"duration":"3ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2025-09-06T19:43:57.622Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2025-09-06T19:43:57.636Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"14ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2025-09-06T19:43:57.636Z"}
+{"level":"info","message":"Retrieved 0 students successfully","timestamp":"2025-09-06T19:44:02.912Z"}
+{"level":"info","message":{"duration":"14ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2025-09-06T19:44:02.918Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2025-09-06T19:44:02.936Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"23ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2025-09-06T19:44:02.941Z"}
+{"level":"info","message":"Retrieved 1 courses successfully","timestamp":"2025-09-06T19:44:03.918Z"}
+{"level":"info","message":{"duration":"4ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":304},"timestamp":"2025-09-06T19:44:03.919Z"}
+{"level":"info","message":"Retrieved 1 courses successfully","timestamp":"2025-09-06T19:44:05.484Z"}
+{"level":"info","message":{"duration":"26ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":304},"timestamp":"2025-09-06T19:44:05.507Z"}
+{"level":"info","message":"Retrieved 1 courses successfully","timestamp":"2025-09-06T19:44:06.320Z"}
+{"level":"info","message":{"duration":"5ms","method":"GET","params":{},"path":"/api/courses","query":{},"status":304},"timestamp":"2025-09-06T19:44:06.322Z"}
+{"level":"info","message":"Retrieved 0 students successfully","timestamp":"2025-09-06T19:44:08.076Z"}
+{"level":"info","message":{"duration":"38ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2025-09-06T19:44:08.111Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2025-09-06T19:44:08.148Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"38ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2025-09-06T19:44:08.154Z"}
+{"level":"info","message":"Retrieved 0 students successfully","timestamp":"2025-09-06T19:44:08.461Z"}
+{"level":"info","message":{"duration":"36ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2025-09-06T19:44:08.494Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2025-09-06T19:44:08.533Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"40ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2025-09-06T19:44:08.536Z"}
+{"level":"info","message":"Retrieved 0 students successfully","timestamp":"2025-09-06T19:44:09.504Z"}
+{"level":"info","message":{"duration":"11ms","method":"GET","params":{},"path":"/api/students","query":{},"status":304},"timestamp":"2025-09-06T19:44:09.509Z"}
+{"activeCourses":1,"activeStudents":0,"courseCounts":[],"graduates":0,"level":"info","message":"Dashboard statistics retrieved successfully:","successRate":0,"timestamp":"2025-09-06T19:44:09.529Z","totalCourses":1,"totalStudents":0}
+{"level":"info","message":{"duration":"30ms","method":"GET","params":{},"path":"/api/dashboard/stats","query":{},"status":304},"timestamp":"2025-09-06T19:44:09.530Z"}

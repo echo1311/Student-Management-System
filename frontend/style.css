@@ -442,3 +442,78 @@
         }
       }
     
+      /* Multi-select dropdown for course selection */
+#studentCourses {
+  width: 100%;
+  font-size: 1rem;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #bbb;
+  background: #fafafa;
+  box-sizing: border-box;
+  min-height: 120px;
+  max-height: 220px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+/* Highlight select on focus */
+#studentCourses:focus {
+  border-color: #347cff;
+  background: #f0f7ff;
+}
+
+/* Option style */
+#studentCourses option {
+  padding: 5px 8px;
+  font-size: 1rem;
+  background: #fff;
+  color: #333;
+}
+
+/* Small help text under the select */
+#studentCourses + small {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.93em;
+  color: #555;
+}
+
+/* Form group spacing improvement (optional) */
+.form-group {
+  margin-bottom: 20px;
+}
+.user-profile {
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;        /* places the dropdown just below the avatar */
+  right: 0;
+  background-color: #2564ebe5;
+  border: 1px solid #347cff;
+  border-radius: 4px;
+  padding: 10px;
+  min-width: 150px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0);
+  z-index: 100;
+}
+
+
+.dropdown-menu.show {
+  display: block !important;
+}
+
+#logoutButton {
+  width:100%; padding:6px;border-radius:5px;border-color: #55555531; background-color: #5c93f9; cursor:pointer;
+}
+#logoutButton:hover {
+  color: white;
+  background-color: #1e55b9;
+}
